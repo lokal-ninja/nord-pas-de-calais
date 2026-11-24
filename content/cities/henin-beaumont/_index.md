@@ -1,6 +1,6 @@
 ---
 title: Hénin-Beaumont
 url: /henin-beaumont/
-latitude: 50.421
-longitude: 2.952
+latitude: 50.416
+longitude: 2.977
 ---
